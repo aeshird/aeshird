@@ -4,7 +4,9 @@
 
 ## About Me
 
+<p align="justify">
 I am the Assistant Director of Admissions & Student Services for CIMBA Italy Programs at The University of Iowa Tippie College of Business. After participating in the summer study abroad program as a student, I am happy to be back and working with the program full-time. Previously, I spent two years with Iowa Hawkeye Athletics as the Assistant Director of Premium & Event Services, managing event spaces for athletic events, game days, and public and non-profit events. Outside of work, I am continuing to build my skills in web development and design through certificate programs. My long-term goal is to work on websites for a sports team, with a particular interest in motorsports and college athletics.
+</p>
 
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/ainsleyshird/) [![Website Badge](https://img.shields.io/badge/Website-3b5998?style=flat-square&logo=google-chrome&logoColor=white)](https://ainsleyshird.com/)
 
